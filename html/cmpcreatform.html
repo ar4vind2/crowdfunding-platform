@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>FUNDIFY.com</title>
+	<link rel="stylesheet" type="text/css" href="http://localhost/crowdfunding/css/campcreation.css">
+</head>
+<script>
+        function validateForm() {
+            var title = document.getElementById("title").value;
+            var description= document.getElementById("desc").value;
+            var category= document.getElementById("category").value;
+            var fund_target = document.getElementById("fundt").value;
+            var duration = document.getElementById("duration").value;
+            var image_video = document.getElementById("imgvid").value;
+        }
+</script>
+	<h1><u>CAMPAIGN CREATION</u></h1>
+
+<body>
+	<div class="container">
+	<form method="post" action="http://localhost/crowdfunding/php/campaign.php">
+		
+
+		<label for="title">Title:</label>
+		<input type="text" name="title"><br><br>
+
+		<label for="desc">Description:</label>
+		<input type="text" name="desc"><br><br>
+
+		<label for="category">Category:</label>
+		<select id="category" name="category">
+			<option value="select" selected>Choose one</option>
+			<option value="DisasterRelief">Disaster Relief</option>
+			<option value="Medicalexpense">Medical expense</option>
+			<option value="Socialissue">Social issue</option>
+		</select><br><br>
+
+		<label for="fundt">Fund Target:</label>
+		<input type="text" name="fundt"><br><br>
+
+		<label for="duration">Duration:</label>
+		<input type="text" name="duration"><br><br>
+
+		<label for="imgvid">Imag/Videos</label>
+        <input type="file" name="imgvid" accept="image/*" optional>
+
+		<div class="button-container">
+			<button type="Submit">Create</button>
+		    <button type="Reset">Reset</button><br><br>
+		</div>    
+	</div>
+	</form>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>FUNDIFY.com</title>
+	<link rel="stylesheet" type="text/css" href="http://localhost/crowdfunding/css/logform.css">
+</head>
+
+<body>
+	<script>
+        function validateForm() {
+            var username = document.getElementById("uname").value;
+            var password = document.getElementById("pass").value;
+          }
+        </script>
+
+<nav class="navbar">
+	<div class="logo">
+		<a href="http://localhost/crowdfunding/php/homepage.php"><img src="http://localhost/crowdfunding/images/logo.png" alt="Logo"></a>
+	</div>
+	<span class="navbar-title"><a href="http://localhost/crowdfunding/php/homepage.php">Fundify</a></span>
+	<ul class="nav-links">
+		<li><a href="http://localhost/crowdfunding/php/homepage.php">Home</a></li>
+		<li><a href="http://localhost/crowdfunding/html/regiform.html">Register</a></li>
+		<li><a href="http://localhost/crowdfunding/php/logfrm.php">Login</a></li>
+		<li><a href="http://localhost/crowdfunding/php/donateview.php">Campaigns</a></li>
+		<li><a href="http://localhost/crowdfunding/html/categoriesdt.html">Categories</a></li>
+		<li><a href="#contact">Contact</a></li><div>&nbsp;</div>
+	</ul>
+</nav>
+
+<div class="container">
+<form method="post" action="http://localhost/crowdfunding/php/logfrm.php">
+
+	<h1>Login</h1><br>
+	<img id="loginimg" src="http://localhost/crowdfunding/images/login.gif" width="70" height="70" alt="login"><br>
+
+
+	
+	<label for="uname">Username</label>
+	<input type="text" name="uname"><br>
+
+	<label for="pass">Password</label>
+	<input type="password" name="pass"><br><br>
+
+	<div class="button-container">
+			<button type="Submit">Login</button>
+		</div>   
+		<a href="http://localhost/crowdfunding/html/regiform.html" class="register-link">Not a user? Register</a>
+
+	</div>
+</form>
+<script>
+	// Smooth scrolling function
+	function scrollToContact() {
+		const contactSection = document.getElementById('contact');
+		window.scrollTo({
+			top: contactSection.offsetTop,
+			behavior: 'smooth'
+		});
+	}
+
+	// Add event listener to Contact link
+	const contactLink = document.querySelector('.nav-links li a[href="#contact"]');
+	contactLink.addEventListener('click', function(e) {
+		e.preventDefault();
+		scrollToContact(); 
+	});
+</script>
+
+
+  <footer id="contact">
+	<div class="footer-column">
+		<div class="footer-content">
+			<h3>Contact Us</h3>
+			<p>Address: Pulamon junction, Kollam, Kerala, India</p>
+			<p>Email: fundify@gmail.com</p>
+			<p>Phone: +91 12345 67890</p>
+		</div>
+	</div>
+	<div class="footer-column">
+		<div class="footer-links">
+			<h3>Menu</h3>
+			<a href="http://localhost/crowdfunding/html/homepage.html">Home</a>
+			<a href="http://localhost/crowdfunding/html/regiform.html">Register</a>
+			<a href="http://localhost/crowdfunding/php/logfrm.php">Login</a>
+			<a href="http://localhost/crowdfunding/php/donateview.php">Campaigns</a>
+			<a href="http://localhost/crowdfunding/html/categoriesdt.html">Categories</a>
+			<a href="http://localhost/crowdfunding/html/contact.html">Contact</a>
+		</div>
+	</div>
+	<div class="footer-column">
+		<div class="footer-links">
+			<h3>Useful Links</h3>
+			<a href="privacy.html">Privacy Policy</a>
+			<a href="terms.html">Terms of Service</a>
+			<a href="faq.html">FAQ</a>
+			<a href="support.html">Support</a>
+		</div>
+	</div>
+</footer>
+
+</body>
+</html>

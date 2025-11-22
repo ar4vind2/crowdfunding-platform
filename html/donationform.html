@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>FUNDIFY.com</title>
+	<link rel="stylesheet" type="text/css" href="http://localhost/crowdfunding/css/donation.css">
+<script>
+        function validateForm() {
+            var donation_amount = document.getElementById("damount").value;
+            var date= document.getElementById("date").value;
+           
+        }
+
+</script>
+
+</head>
+<body>
+	<div class="container">
+	<form method="post" action="http://localhost/crowdfunding/php/donation.php">
+		<h1>Donate</h1>
+		<img src="http://localhost/crowdfunding/images/donate.gif" alt="donate">
+		<br>
+		
+		<label for="damount">Amount:</label>
+		<input type="text" name="damount"><br><br>
+
+		<label for="paymethod">Payment Method:</label>
+		<select id="paymethod" name="paymethod">
+			<option value="select" selected>Choose a method</option>
+			<option value="upi">UPI</option>
+			<option value="credit/debit/atm">Credit/Debit/ATM card</option>
+			<option value="Netbanking"> Netbanking</option>
+			<option value="gpay">Gpay</option>
+		</select>
+
+		<div class="button-container">
+			<button type="Submit">Donate</button>
+		</div>    
+	</div>
+     </form>
+	 </body>
+</html>

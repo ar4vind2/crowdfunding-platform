@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Users</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background-color: #1e1e1e;
+        }
+        .dashboard {
+            width: 80%;
+            max-width: 1200px;
+            background: #fff;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .header, .footer {
+            padding: 20px;
+            background-color: #3498db;
+            color: white;
+            text-align: center;
+        }
+        .header {
+            border-bottom: 2px solid #2980b9;
+        }
+        .footer {
+            border-top: 2px solid #2980b9;
+        }
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .box {
+            background-color: #f2f2f2;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+        }
+        .box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        .box img {
+            width: 70px;
+            height: 70px;
+        }
+        .box-subtitle {
+            margin-top: 10px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard">
+        <div class="header">
+            <h1>Manage Users</h1>
+        </div>
+        <div class="grid-container">
+            <div class="box">
+                <a href="http://localhost/crowdfunding/php/deleteuser_view.php">
+                    <img src="http://localhost/crowdfunding/images/profile.png" alt="Delete">
+                    <div class="box-subtitle">View & Delete Users</div>
+                </a>
+            </div>
+        </div>
+        <div class="footer">
+            <p>Additional links or information</p>
+        </div>
+    </div>
+</body>
+</html>

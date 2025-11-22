@@ -1,0 +1,175 @@
+.container {
+    width: 350px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f5f5f5;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    text-align: center;
+    line-height: 1.6;
+    position: relative;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.2); /* Add a shadow to the container */
+}
+.navbar {
+    position: fixed; 
+    top: 0; 
+    width: 100%; 
+    z-index: 1000; 
+    background-color: #f8f9fa;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+body {
+    background-color: #eaeaea;
+    margin: 0;
+    padding-top: 60px; 
+}
+.logo{
+    flex: 1;
+    margin-right: 10px; /* Add margin to the right of the logo */
+}
+.logo img {
+    height: 40px;
+}
+.navbar-title{
+    font-size: 20px;
+    font-weight: bold;
+    margin-right: 500px;
+    font-family: 'Audiowide', sans-serif;
+    text-shadow: 4px 4px 4px #aaa;
+}
+.navbar .navbar-title a{
+    text-decoration: none; 
+    color: #333; 
+    font-weight: bold; 
+    font-size: 1.2em; 
+}
+.navbar .navbar-title a:hover {
+    color: #555; 
+}
+
+.nav-links {
+    font-family: Arial, sans-serif;
+    list-style-type: none;
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+.nav-links li {
+    margin-right: 15px;
+}
+
+.nav-links li a {
+    color: #333;
+    text-decoration: none;
+    padding: 14px 20px;
+    display: block;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+    background-color: #3498db;
+    border-radius: 5px;
+}
+#loginimg {
+    display: block; /* Make the image a block element to center it */
+    margin: 0 auto; /* Center the image horizontally */
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+}
+h1 {
+    text-align: center; 
+    margin-bottom: 10px;
+    color: #3498db;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 26px;
+}
+.register-link {
+    font-size: 14px;
+    color: #999;
+}
+
+label {
+    display: inline-block;
+    font-size: 18px;
+    width: 120px;
+    margin-bottom: 15px;
+    color: #444; 
+}
+
+input[type="text"],
+input[type="password"]
+{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    text-align: center;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box; 
+}
+
+
+button {
+    width: 140px;
+    padding: 12px;
+    margin-top: 30px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+
+button:hover {
+    background-color: #2980b9;
+}
+
+.button-container {
+    text-align: center;
+    margin-top: 20px;
+}
+footer {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.footer-column {
+    flex: 1;
+    margin: 10px;
+}
+
+.footer-column:first-child {
+    flex: 2;
+}
+
+.footer-content, .footer-links {
+    margin-bottom: 20px;
+}
+
+.footer-links a {
+    display: block;
+    color: #40d3dc;
+    text-decoration: none;
+    margin-bottom: 5px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,212 @@
+.container {
+    width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #f5f5f5;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    text-align: left; 
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+}
+.navbar {
+    position: fixed; 
+    top: 0; 
+    width: 100%; 
+    z-index: 1000; 
+    background-color: #f8f9fa;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    background-color: #f9f9f9;
+    margin: 0;
+    padding-top: 60px; 
+}
+.logo{
+    flex: 1;
+    margin-right: 10px; /* Add margin to the right of the logo */
+}
+.logo img {
+    height: 40px;
+}
+#strengthText {
+    display: block;
+    margin-top: 5px;
+    font-size: 14px;
+    color: #333;
+}
+#errorText {
+    display: block;
+    margin-top: 10px;
+    color: red;
+    font-size: 14px;
+}
+.tick-mark {
+    display: none;
+    color: green;
+    margin-left: 10px;
+}
+.error-message {
+    color: red;
+    font-size: 0.9em;
+}
+.password-mismatch {
+    display: none;
+    color: red;
+}
+.navbar-title{
+    font-size: 20px;
+    font-weight: bold;
+    margin-right: 500px;
+    font-family: 'Audiowide', sans-serif;
+    text-shadow: 4px 4px 4px #aaa;
+}
+.navbar .navbar-title a{
+    text-decoration: none; 
+    color: #333; 
+    font-weight: bold; 
+    font-size: 1.2em; 
+}
+.navbar .navbar-title a:hover {
+    color: #555; 
+}
+
+.nav-links {
+    font-family: Arial, sans-serif;
+    list-style-type: none;
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+.nav-links li {
+    margin-right: 15px;
+}
+
+.nav-links li a {
+    color: #333;
+    text-decoration: none;
+    padding: 14px 20px;
+    display: block;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+    background-color: #3498db;
+    border-radius: 5px;
+}
+#register {
+    display: block; /* Make the image a block element to center it */
+    margin: 0 auto; /* Center the image horizontally */
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+}
+h1 {
+    text-align: center; 
+    margin-bottom: 10px;
+    color: #3498db;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 32px;
+}
+.login-link {
+    display: block;
+    text-align: center; 
+    font-size: 14px;
+    color: #999; 
+}
+label {
+    display: inline-block;
+    width: 120px;
+    font-size: 18px;
+    font-style: bold;
+    color: #4d4d4d;
+    margin-bottom: 10px;
+    color: rgba(20, 10, 1, 0.877); 
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="date"],
+input[type="tel"]
+{
+    width: 220px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box; 
+}
+
+
+button {
+    width: 120px;
+    padding: 12px;
+    margin-top: 10px;
+    background-color: #008cba;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+button[type="reset"] {
+    background-color: #f44336;
+    margin-left: 20px; 
+}
+
+button:hover {
+    background-color: #005f6b;
+}
+
+button[type="reset"]:hover {
+    background-color: #a03636;
+}
+
+.button-container {
+    text-align: center;
+}
+footer {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.footer-column {
+    flex: 1;
+    margin: 10px;
+}
+
+.footer-column:first-child {
+    flex: 2;
+}
+
+.footer-content, .footer-links {
+    margin-bottom: 20px;
+}
+
+.footer-links a {
+    display: block;
+    color: #40d3dc;
+    text-decoration: none;
+    margin-bottom: 5px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
